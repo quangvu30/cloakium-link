@@ -1,6 +1,6 @@
 # Privacy Policy for Cloakium Link
 
-Last updated: November 2026 (version 0.6.0)
+Last updated: November 2026 (version 0.7.0)
 
 Cloakium Link ("we", "our", or "the extension") is a Chrome extension that adds an AI assistant to your browser, saves and runs workflows, and lets you control your own Chrome remotely from Cloakium (https://cloakium.site), from a Telegram bot, or from a CLI agent.
 
@@ -39,7 +39,7 @@ These features only work when you sign in to Cloakium or pair the extension with
 **Other Cloakium services.** Some tools call Cloakium services on your behalf using this Chrome's pairing credential. The credential itself is never shared with web pages.
 
 ## 4. Third-party services
-- **AI providers.** When you use the AI assistant with your own API key, your messages and the page content needed for the task are sent directly from your browser to the provider you chose (for example Anthropic, OpenAI, or a compatible service), not through Cloakium. Their privacy policies apply. If you choose the on-device model, nothing leaves your computer.
+- **AI providers.** When you use the AI assistant with your own API key for a third-party provider (for example Anthropic, OpenAI, or a compatible service), your messages and the page content needed for the task are sent directly from your browser to that provider, not through Cloakium. Their privacy policies apply. If you choose **Cloakium AI Models** (the default), the same data goes to Cloakium's AI gateway, which forwards it to the provider behind the model you picked; Cloakium does not store the content of your messages or answers, only usage records for billing (model, token counts, cost, status, time). If you choose the on-device model, nothing leaves your computer.
 - **Telegram.** If you set up a Telegram bot, the messages, replies and screenshots you exchange with it go through Telegram. Telegram's privacy policy applies.
 
 ## 5. Chrome permissions
