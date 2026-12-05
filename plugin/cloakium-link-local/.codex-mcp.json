@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloakium-link-local": {
+      "command": "node",
+      "args": [
+        "server/link-local.mjs"
+      ],
+      "cwd": "."
+    }
+  }
+}

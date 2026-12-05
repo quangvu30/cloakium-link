@@ -1,0 +1,37 @@
+{
+  "name": "cloakium-link",
+  "version": "0.8.0",
+  "description": "Use your own Chrome (Cloakium Link) through MCP: read pages, click, type, take screenshots, inspect network and console, across your Chrome profiles.",
+  "author": {
+    "name": "Cloakium",
+    "url": "https://cloakium.site"
+  },
+  "homepage": "https://cloakium.site",
+  "repository": "https://github.com/quangvu30/cloakium-link",
+  "keywords": [
+    "browser",
+    "chrome",
+    "automation",
+    "mcp",
+    "cloakium"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Cloakium Link",
+    "shortDescription": "Use your own Chrome",
+    "longDescription": "Use your own Chrome (Cloakium Link) through MCP: read pages, click, type, take screenshots, inspect network and console, across your Chrome profiles.",
+    "developerName": "Cloakium",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://cloakium.site",
+    "supportURL": "https://cloakium.site/policy#contact",
+    "privacyPolicyURL": "https://cloakium.site/policy#privacy",
+    "termsOfServiceURL": "https://cloakium.site/policy#terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "List my Chrome profiles in Cloakium Link"
+    ]
+  }
+}

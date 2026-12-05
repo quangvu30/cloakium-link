@@ -1,0 +1,12 @@
+Cloakium Link plugin
+Copyright 2026 The Cloakium Link plugin authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Cloakium name and logo are not licensed under the Apache License (see section 6 of
+LICENSE). The logo file assets/icon.png may be redistributed only unmodified, as part of
+this plugin. Do not use the name or logo to present a modified version as the official
+Cloakium Link plugin.
+
+The plugin only connects an agent to the Cloakium service (https://cloakium.site). Using
+the service is governed by its own terms: https://cloakium.site/policy#terms

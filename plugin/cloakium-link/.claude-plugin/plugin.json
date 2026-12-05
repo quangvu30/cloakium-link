@@ -1,0 +1,20 @@
+{
+  "name": "cloakium-link",
+  "version": "0.8.0",
+  "description": "Use your own Chrome (Cloakium Link) through MCP: read pages, click, type, take screenshots, inspect network and console, across your Chrome profiles.",
+  "author": {
+    "name": "Cloakium",
+    "url": "https://cloakium.site"
+  },
+  "homepage": "https://cloakium.site",
+  "repository": "https://github.com/quangvu30/cloakium-link",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://cloakium.site/policy#privacy",
+  "keywords": [
+    "browser",
+    "chrome",
+    "automation",
+    "mcp",
+    "cloakium"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "cloakium",
+  "interface": {
+    "displayName": "Cloakium"
+  },
+  "plugins": [
+    {
+      "name": "cloakium-link",
+      "source": {
+        "source": "local",
+        "path": "./plugin/cloakium-link"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cloakium-link-local",
+      "source": {
+        "source": "local",
+        "path": "./plugin/cloakium-link-local"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -30,8 +30,9 @@ Cloakium Link biến Chrome thành một trợ lý làm việc thực thụ: hi�
 
 ### Kết nối agent CLI
 - Cho Claude Code, Codex, Gemini CLI và các agent khác dùng Chrome của bạn để làm việc trên web.
-- Không cần cài thêm gì trên máy: chỉ cần API key Cloakium và bộ skill có sẵn trên trang **API key**.
-- Bật riêng cho từng profile Chrome, yêu cầu gói Cloakium Link.
+- **Qua Cloakium**: dùng từ bất cứ đâu, đăng nhập bằng tài khoản Cloakium, yêu cầu gói Cloakium Link.
+- **Trên chính máy này** (Cloakium Link Local): agent chạy cùng máy điều khiển nhiều profile Chrome, không qua server, không cần tài khoản. Lần đầu Chrome hỏi **Cho phép** kèm mã 6 số.
+- Bật riêng cho từng profile Chrome. Plugin cho agent nằm trong thư mục [`plugin/`](plugin/).
 
 ### Công cụ cho lập trình viên
 - **Network**: theo dõi request, xem header, payload, response và message WebSocket, sao chép dưới dạng cURL.
@@ -61,9 +62,26 @@ Yêu cầu Chrome 116 trở lên. Mô hình chạy trên máy cần Chrome 138 t
 
 Extension cần quyền đọc và thao tác trên các trang web, quản lý tab, gửi thông báo và tải file để thực hiện các tính năng trên. Chi tiết xem tại [Chính sách bảo mật](PRIVACY_POLICY.md).
 
+## Plugin cho agent CLI
+
+```
+/plugin marketplace add quangvu30/cloakium-link
+/plugin install cloakium-link@cloakium          # qua Cloakium
+/plugin install cloakium-link-local@cloakium    # trên chính máy này
+```
+
+Codex, ChatGPT, claude.ai và agent khác: xem [`plugin/README.md`](plugin/README.md).
+
 ## Về repo này
 
-Repo chỉ chứa **bản build** để cài đặt. Mỗi lần phát hành, `cloakium-link.zip` và thư mục `cloakium-link/` được thay bằng bản mới nhất; số phiên bản ghi trong `cloakium-link/manifest.json` và lịch sử commit.
+Repo chỉ chứa **bản build**, mỗi lần phát hành được thay toàn bộ. Extension, plugin và Cloakium Link Local dùng chung một số phiên bản.
+
+| | |
+|---|---|
+| `cloakium-link/`, `cloakium-link.zip` | extension Chrome |
+| [`plugin/`](plugin/) | plugin cho agent: `cloakium-link` (qua Cloakium), `cloakium-link-local` (trên máy này) |
+| `.claude-plugin/`, `.agents/` | marketplace cho Claude Code và Codex |
+| [`CHANGELOG.md`](CHANGELOG.md), [`releases/`](releases/) | release note từng phiên bản |
 
 Hỗ trợ và gói dịch vụ: [cloakium.site](https://cloakium.site)
 
@@ -99,8 +117,9 @@ Cloakium Link turns Chrome into a real working assistant: it understands the pag
 
 ### CLI agents
 - Let Claude Code, Codex, Gemini CLI and other agents use your Chrome to work on the web.
-- Nothing to install locally: just a Cloakium API key and the ready-made skill on the **API keys** page.
-- Turned on per Chrome profile; requires a Cloakium Link plan.
+- **Through Cloakium**: works from anywhere, sign in with your Cloakium account; requires a Cloakium Link plan.
+- **On this computer** (Cloakium Link Local): an agent on the same computer drives several Chrome profiles, with no server and no account. The first time, Chrome asks you to **Allow** with a 6-digit code.
+- Turned on per Chrome profile. The agent plugins are in the [`plugin/`](plugin/) folder.
 
 ### Developer tools
 - **Network**: follow requests, inspect headers, payloads, responses and WebSocket messages, copy as cURL.
@@ -130,8 +149,25 @@ Requires Chrome 116 or later. The on-device model needs desktop Chrome 138 or la
 
 The extension needs access to read and act on web pages, manage tabs, show notifications and download files to provide these features. See the [Privacy Policy](PRIVACY_POLICY.md) for details.
 
+## Agent plugins
+
+```
+/plugin marketplace add quangvu30/cloakium-link
+/plugin install cloakium-link@cloakium          # through Cloakium
+/plugin install cloakium-link-local@cloakium    # on this computer
+```
+
+Codex, ChatGPT, claude.ai and other agents: see [`plugin/README.md`](plugin/README.md).
+
 ## About this repository
 
-This repository holds the **build** only. Each release replaces `cloakium-link.zip` and the `cloakium-link/` folder; the version is in `cloakium-link/manifest.json` and in the commit history.
+This repository holds the **build** only; each release replaces everything. The extension, the plugins and Cloakium Link Local share one version number.
+
+| | |
+|---|---|
+| `cloakium-link/`, `cloakium-link.zip` | the Chrome extension |
+| [`plugin/`](plugin/) | agent plugins: `cloakium-link` (through Cloakium), `cloakium-link-local` (on this computer) |
+| `.claude-plugin/`, `.agents/` | marketplaces for Claude Code and Codex |
+| [`CHANGELOG.md`](CHANGELOG.md), [`releases/`](releases/) | release notes for every version |
 
 Support and plans: [cloakium.site](https://cloakium.site)

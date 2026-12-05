@@ -1,0 +1,21 @@
+{
+  "name": "cloakium-link-local",
+  "version": "0.8.0",
+  "description": "Let CLI agents drive the Chrome profiles on this computer through the Cloakium Link extension, with no Cloakium server or account: read pages, click, type, screenshots, network and console.",
+  "author": {
+    "name": "Cloakium",
+    "url": "https://cloakium.site"
+  },
+  "homepage": "https://cloakium.site",
+  "repository": "https://github.com/quangvu30/cloakium-link",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://cloakium.site/policy#privacy",
+  "keywords": [
+    "browser",
+    "chrome",
+    "automation",
+    "mcp",
+    "cloakium",
+    "local"
+  ]
+}

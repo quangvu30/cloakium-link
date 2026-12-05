@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cloakium-link": {
+      "type": "http",
+      "url": "https://cloakium.site/api/v1/mcp"
+    }
+  }
+}
