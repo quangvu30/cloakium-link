@@ -1,6 +1,6 @@
 # Privacy Policy for Cloakium Link
 
-Last updated: December 2026 (version 0.8.0)
+Last updated: December 2026 (version 0.8.1)
 
 Cloakium Link ("we", "our", or "the extension") is a Chrome extension that adds an AI assistant to your browser, saves and runs workflows, and lets you control your own Chrome remotely from Cloakium (https://cloakium.site), from a Telegram bot, or from a CLI agent.
 
@@ -21,7 +21,7 @@ The following stays in your Chrome profile (local extension storage) and is neve
 
 You can delete this data at any time by clearing it in the extension or by removing the extension.
 
-**CLI agents on this computer (Cloakium Link Local).** If you turn on **CLI agents on this computer** for a Chrome profile, a CLI agent running on the same computer can send it commands through a small program on that computer (the local hub, reached at 127.0.0.1). No Cloakium account is used and nothing is sent to Cloakium. In that case:
+**Local agents (Cloakium Link Local).** If you turn on **Allow local agents** for a Chrome profile, an agent running on the same computer can send it commands through a small program on that computer (the local hub, reached at 127.0.0.1). No Cloakium account is used and nothing is sent to Cloakium. In that case:
 - the extension keeps, in this Chrome profile, a key that identifies the profile (stored so that it cannot be exported), a random profile id, the name you give the profile, and the fingerprint of the local hub's key you approved;
 - the local hub keeps on your computer its own key, the list of profiles you approved (id, name, browser, key fingerprint, approval and last seen time) and an event log without page content, command arguments or results;
 - the first time, and whenever the hub's key changes, Chrome asks you to approve it with a 6-digit code;
@@ -37,7 +37,7 @@ These features only work when you sign in to Cloakium or pair the extension with
 
 **Remote control.** When you connect from **My Chrome** on Cloakium, Cloakium relays only the messages that set up the connection. The screen picture and your mouse and keyboard input go directly between the two browsers. They do not pass through Cloakium servers, and we do not record them. Connection setup uses standard network servers (STUN) that can see the IP addresses of the two browsers.
 
-**CLI agents (Claude Code, Codex, Gemini CLI and others).** If you turn on **Allow CLI agents** for a Chrome profile, an agent that holds your Cloakium API key can send it commands through Cloakium. In that case:
+**Agents via Cloakium (Claude Code, Codex, Gemini CLI and others).** If you turn on **Allow agents via Cloakium** for a Chrome profile, an agent that holds your Cloakium API key can send it commands through Cloakium. In that case:
 - the commands, and their results (for example page text, page details and screenshots), pass through Cloakium servers between your agent and your Chrome;
 - Cloakium does not keep the commands' arguments or results after delivering them;
 - for your account's security, Cloakium logs each command with the tool name, the Chrome it ran on, the API key used, whether it succeeded, the time and the IP address;
@@ -58,14 +58,14 @@ Cloakium Link asks only for the permissions its features need:
 - `sidePanel`: shows the extension beside the page.
 - `offscreen`: keeps the connection for remote control and CLI agents (through Cloakium or on this computer) running in the background.
 - `storage`: saves your settings and history in your browser.
-- `notifications`: asks you to approve a CLI agent on this computer, tells you when a remote session, the Telegram bot or a CLI agent starts controlling this Chrome, when a remote session ends, when someone enters a wrong access password, and when this Chrome is unpaired.
+- `notifications`: asks you to approve a local agent, tells you when a remote session, the Telegram bot or a CLI agent starts controlling this Chrome, when a remote session ends, when someone enters a wrong access password, and when this Chrome is unpaired.
 - `downloads`: saves files, exports and screenshots you ask for.
 
 ## 6. Your control
 - Remote control and CLI agents are off until you turn them on, and you can turn them off at any time.
 - While Chrome is being controlled, the extension icon shows **LIVE** or **CLI**, you get a notification, and a **Disconnect** button in the side panel stops it at once.
 - You can revoke Cloakium API keys on the **API keys** page, and unpair or remove a Chrome under **My Chrome**.
-- For CLI agents on this computer, **Forget** in the side panel removes the approval; the next connection asks again.
+- For local agents, **Forget** in the side panel removes the approval; the next connection asks again.
 
 ## 7. Children's privacy
 Cloakium Link is not intended for children under 13 and does not knowingly collect personal information from them.

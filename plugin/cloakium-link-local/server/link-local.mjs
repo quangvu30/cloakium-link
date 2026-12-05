@@ -4039,7 +4039,7 @@ function createLogger(path, role) {
 // package.json
 var package_default = {
   name: "@cloakium/link-local",
-  version: "0.8.0",
+  version: "0.8.1",
   description: "Cloakium Link Local: MCP server + local hub so CLI agents drive the Chrome profiles on this computer through the Cloakium Link extension",
   license: "Apache-2.0",
   homepage: "https://cloakium.site",
@@ -5326,9 +5326,9 @@ function describeProfiles(list) {
     if (p.state === "pending") {
       reason = `waiting for approval in Chrome: ask the user to check that Chrome shows code ${p.code || "?"} and click Allow there`;
     } else if (p.state === "offline") {
-      reason = 'offline: Chrome is closed, or "Agent CLI on this computer" is off in Cloakium Link > Remote';
+      reason = 'offline: Chrome is closed, or "Allow local agents" is off in Cloakium Link > Remote';
     } else if (!p.agent) {
-      reason = "the user has not allowed agents on this profile (Cloakium Link > Remote > Agent CLI on this computer)";
+      reason = "the user has not allowed agents on this profile (Cloakium Link > Remote > Allow local agents)";
     }
     return {
       id: p.id,
@@ -6177,7 +6177,7 @@ var INSTRUCTIONS = "Tools act on the user's own Chrome profiles on this computer
 var ERROR_TEXT = {
   offline: (p) => `profile ${JSON.stringify(p.name)} went offline`,
   pending: (p) => `profile ${JSON.stringify(p.name)} is waiting for approval in Chrome`,
-  agentDisabled: () => "the user has not allowed agents on this profile (Cloakium Link > Remote > Agent CLI on this computer)",
+  agentDisabled: () => "the user has not allowed agents on this profile (Cloakium Link > Remote > Allow local agents)",
   timeout: () => "timed out after 90s (the profile may still be busy with an earlier call)",
   canceled: () => "canceled",
   hubClosed: () => "lost connection to the local hub: try again",
@@ -6359,7 +6359,7 @@ function setupHint() {
   return [
     "To connect a Chrome profile (the user does this, not the agent):",
     "1. Install the Cloakium Link extension (Chrome Web Store) in that profile.",
-    '2. Open its side panel > Remote > "Agent CLI on this computer" and turn the switch on.',
+    '2. Open its side panel > Remote and turn on "Allow local agents".',
     "3. Chrome asks for approval with a 6-digit code: click Allow when it matches the code shown by the profiles tool.",
     `Troubleshooting: ${node} ${script} doctor`
   ].join("\n");
@@ -6518,7 +6518,7 @@ async function cmdDoctor() {
       client.close();
     } else check(true, `port ${ctx.port} is free (the hub starts with the first agent)`);
   } catch (e) {
-    check(false, `port ${ctx.port}`, `${e.message}: set CLOAKIUM_LINK_LOCAL_PORT for the agent and the same port in the extension (Remote > Agent CLI on this computer)`);
+    check(false, `port ${ctx.port}`, `${e.message}: set CLOAKIUM_LINK_LOCAL_PORT for the agent and the same port in the extension (Remote > Local agents > Advanced)`);
   }
   out(bad ? `
 ${bad} problem(s).` : "\nAll good.");

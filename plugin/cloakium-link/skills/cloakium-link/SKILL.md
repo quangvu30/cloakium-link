@@ -14,8 +14,8 @@ so treat it like working on their computer: careful, minimal, and transparent.
 - Connect the MCP server: the client opens a Cloakium sign-in page and the user approves the
   connection (OAuth). Headless agents use a Cloakium API key with the `link` scope instead, sent as
   `Authorization: Bearer` from `CLOAKIUM_API_KEY` (never print or log it).
-- An active Cloakium Link plan.
-- In each Chrome profile: Cloakium Link signed in, and Remote > "Allow CLI agents" turned on.
+- A Cloakium Link plan only if this Cloakium site requires one (the `profiles` tool says so).
+- In each Chrome profile: Cloakium Link signed in, and Remote > "Allow agents via Cloakium" turned on.
 
 ## Working with profiles and tabs
 

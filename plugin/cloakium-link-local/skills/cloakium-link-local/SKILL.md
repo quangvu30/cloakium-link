@@ -7,15 +7,15 @@ description: Use the user's own Chrome profiles on this computer (their real, lo
 
 The MCP server `cloakium-link-local` runs on this computer (`link-local.mjs`, started by the agent's MCP
 config). It starts a small hub on `127.0.0.1`, and every Chrome profile with the Cloakium Link extension
-and "Agent CLI on this computer" switched on connects to it. Nothing goes through a Cloakium server.
+and "Allow local agents" switched on connects to it. Nothing goes through a Cloakium server.
 Every call acts on a real browser the user is logged in to, so treat it like working on their
 computer: careful, minimal, and transparent.
 
 ## Setup (done by the user, not by you)
 
 - Node.js 20.10 or newer.
-- In each Chrome profile: install Cloakium Link, open its side panel > Remote > "Agent CLI on this
-  computer", and turn the switch on.
+- In each Chrome profile: install Cloakium Link, open its side panel > Remote > "Local agents", and
+  turn on "Allow local agents".
 - The first time a profile connects, Chrome asks the user to approve with a 6-digit code. The user
   clicks Allow in Chrome when the code matches the one you report.
 

@@ -1,6 +1,6 @@
 # Cloakium Link
 
-**Trợ lý AI, tự động hoá và điều khiển từ xa cho chính trình duyệt Chrome của bạn.**
+**Trợ lý AI, tự động hoá và điều khiển từ xa cho chính trình duyệt Chrome của bạn.** Xem agent làm việc: [link.cloakium.site](https://link.cloakium.site)
 
 Cloakium Link biến Chrome thành một trợ lý làm việc thực thụ: hiểu trang bạn đang xem, tự thao tác thay bạn, lưu lại quy trình để chạy lại, và cho phép bạn điều khiển Chrome từ xa qua [Cloakium](https://cloakium.site), Telegram hoặc agent CLI.
 
@@ -89,7 +89,7 @@ Hỗ trợ và gói dịch vụ: [cloakium.site](https://cloakium.site)
 
 # Cloakium Link (English)
 
-**An AI assistant, automation and remote control for your own Chrome.**
+**An AI assistant, automation and remote control for your own Chrome.** Watch the agent work: [link.cloakium.site](https://link.cloakium.site/en)
 
 Cloakium Link turns Chrome into a real working assistant: it understands the page you are on, acts for you, saves your routines to run again, and lets you control Chrome remotely through [Cloakium](https://cloakium.site), Telegram or a CLI agent.
 

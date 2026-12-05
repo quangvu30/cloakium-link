@@ -19,7 +19,7 @@ itself as a marketplace.
 
 1. A Cloakium account with an active Cloakium Link plan.
 2. The Cloakium Link extension in each Chrome profile you want to use, signed in, with
-   **Remote > Allow CLI agents** turned on.
+   **Remote > Allow agents via Cloakium** turned on.
 
 The first time the agent uses a tool, your client opens a Cloakium page in the browser. Sign in and
 approve the connection. You can see and revoke connected apps on the Link page of cloakium.site.
@@ -86,7 +86,7 @@ Keep the key in an environment variable; never commit it.
 plan or server. Its MCP server (`server/link-local.mjs`) starts a small hub on `127.0.0.1`.
 
 1. In each Chrome profile you want to use: Cloakium Link (0.8.0 or newer) > **Remote** >
-   **CLI agents on this computer** > turn the switch on.
+   turn on **Allow local agents**.
 2. Install the plugin (below) and give the agent a task.
 3. The first time, Chrome asks you to approve the connection with a 6-digit code. Click **Allow**
    when it matches the code the agent reports.
@@ -110,7 +110,7 @@ codex mcp add cloakium-link-local -- node /path/to/cloakium-link/plugin/cloakium
 
 Troubleshooting: `node server/link-local.mjs doctor`. Other commands: `status`, `forget <profile>`,
 `reset-key`, `stop`. If port 47321 is taken, set `CLOAKIUM_LINK_LOCAL_PORT` for the agent and the
-same port in the extension (Remote > CLI agents on this computer > Advanced).
+same port in the extension (Remote > Local agents > Advanced).
 
 Once you approve a profile, any program running under your computer account can use it. Keep the
 switch off when you do not need it; **Disconnect** in the side panel stops the agent at once.

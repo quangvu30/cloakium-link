@@ -2,6 +2,7 @@
 
 One release covers the Chrome extension, the agent plugins and Cloakium Link Local.
 
+- [0.8.1](releases/0.8.1.md) (2026-12-06)
 - [0.8.0](releases/0.8.0.md) (2026-12-05)
 - [0.7.0](releases/0.7.0.md) (2026-11-27)
 - [0.6.0](releases/0.6.0.md) (2026-11-21)
@@ -18,6 +19,28 @@ One release covers the Chrome extension, the agent plugins and Cloakium Link Loc
 - [0.2.0](releases/0.2.0.md) (2026-11-01)
 - [0.1.1](releases/0.1.1.md) (2026-10-25)
 - [0.1.0](releases/0.1.0.md) (2026-10-19)
+
+---
+
+## Cloakium Link 0.8.1 (2026-12-06)
+
+### Tiếng Việt
+
+- Đổi tên hai cách cho agent điều khiển Chrome ở tab Từ xa: **Agent qua Cloakium** (trước là "Agent CLI") và **Agent trên máy** (trước là "Agent CLI trên máy này"). Tiếng Anh: **Agents via Cloakium** và **Local agents**. Plugin, thông báo của Chrome và hướng dẫn dùng tên mới.
+- Phần cài đặt Agent trên máy (tên profile, cổng, ghép) chỉ hiện khi bật công tắc **Cho phép agent trên máy**.
+- Tab Workflows khi chưa có workflow nào: thêm link **Khám phá xem bạn có thể làm gì với Cloakium Link** tới trang giới thiệu.
+- Logo Cloakium Link mới cho icon extension và side panel.
+- Plugin `cloakium-link`: chỉ cần gói Cloakium Link khi site Cloakium yêu cầu (tool `profiles` sẽ báo).
+- Không thêm quyền mới cho extension.
+
+### English
+
+- The two ways for agents to drive Chrome in the Remote tab are renamed: **Agents via Cloakium** (was "CLI agent") and **Local agents** (was "CLI agents on this computer"). The plugins, Chrome notifications and setup guides use the new names.
+- The Local agents settings (profile name, port, pairing) show only when **Allow local agents** is on.
+- Workflows tab with no workflows yet: a **See what you can do with Cloakium Link** link to the landing page.
+- New Cloakium Link logo for the extension icons and the side panel.
+- `cloakium-link` plugin: a Cloakium Link plan is needed only when the Cloakium site requires one (the `profiles` tool says so).
+- No new extension permissions.
 
 ---
 
