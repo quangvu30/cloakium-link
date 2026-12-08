@@ -4039,7 +4039,7 @@ function createLogger(path, role) {
 // package.json
 var package_default = {
   name: "@cloakium/link-local",
-  version: "0.8.1",
+  version: "0.8.2",
   description: "Cloakium Link Local: MCP server + local hub so CLI agents drive the Chrome profiles on this computer through the Cloakium Link extension",
   license: "Apache-2.0",
   homepage: "https://cloakium.site",
@@ -4674,7 +4674,7 @@ var link_tools_default = {
       name: "screenshot",
       group: "page",
       safe: true,
-      description: "Capture the tab as an image. By default this is the visible area only. With full_page: true it captures the whole scrollable page, which needs the Chrome debugger (the user sees a yellow bar) and is not available in every build. The image is shown to the user in the panel; the tool result is metadata only.",
+      description: "Capture the tab as an image. By default this is the visible area only. With full_page: true it captures the whole scrollable page, which needs the Chrome debugger (the user sees a yellow bar) and is not available in every build. In the extension panel the image is shown to the user and the result is metadata only; agents connected through MCP (Cloakium Link) get the image in the result.",
       parameters: {
         type: "object",
         properties: {

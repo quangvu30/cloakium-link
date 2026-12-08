@@ -1,6 +1,6 @@
 {
   "name": "cloakium-link-local",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Let CLI agents drive the Chrome profiles on this computer through the Cloakium Link extension, with no Cloakium server or account: read pages, click, type, screenshots, network and console.",
   "author": {
     "name": "Cloakium",

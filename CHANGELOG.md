@@ -2,6 +2,7 @@
 
 One release covers the Chrome extension, the agent plugins and Cloakium Link Local.
 
+- [0.8.2](releases/0.8.2.md) (2026-12-08)
 - [0.8.1](releases/0.8.1.md) (2026-12-06)
 - [0.8.0](releases/0.8.0.md) (2026-12-05)
 - [0.7.0](releases/0.7.0.md) (2026-11-27)
@@ -19,6 +20,22 @@ One release covers the Chrome extension, the agent plugins and Cloakium Link Loc
 - [0.2.0](releases/0.2.0.md) (2026-11-01)
 - [0.1.1](releases/0.1.1.md) (2026-10-25)
 - [0.1.0](releases/0.1.0.md) (2026-10-19)
+
+---
+
+## Cloakium Link 0.8.2 (2026-12-08)
+
+### Tiếng Việt
+
+- Agent qua Cloakium và Agent trên máy: kết quả của tool `screenshot` giờ ghi rõ ảnh đã nằm trong kết quả (trước đây ghi nhầm là chỉ user thấy ảnh, nên agent tưởng mình không có ảnh). Ảnh quá lớn để gửi về thì kết quả cũng nói rõ.
+- Agent trong side panel không đổi: ảnh vẫn hiện cho user, kết quả chỉ có thông tin về ảnh.
+- Không thêm quyền mới cho extension.
+
+### English
+
+- Agents via Cloakium and Local agents: the `screenshot` tool result now says the image is attached to the result (it used to say only the user sees the image, so agents assumed they had none). When an image is too large to return, the result says so.
+- The agent in the side panel is unchanged: the image is shown to the user and the result has metadata only.
+- No new extension permissions.
 
 ---
 

@@ -10,13 +10,13 @@
       "name": "cloakium-link",
       "source": "./plugin/cloakium-link",
       "description": "Use your own Chrome (Cloakium Link) through MCP: read pages, click, type, take screenshots, inspect network and console, across your Chrome profiles.",
-      "version": "0.8.1"
+      "version": "0.8.2"
     },
     {
       "name": "cloakium-link-local",
       "source": "./plugin/cloakium-link-local",
       "description": "Let CLI agents drive the Chrome profiles on this computer through the Cloakium Link extension, with no Cloakium server or account: read pages, click, type, screenshots, network and console.",
-      "version": "0.8.1"
+      "version": "0.8.2"
     }
   ]
 }
